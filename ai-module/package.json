@@ -1,0 +1,7 @@
+{
+  "name": "railway-tech-ai-module",
+  "version": "1.0.0",
+  "description": "Transparent mathematical and rule-based railway analytics demonstration module",
+  "main": "index.js",
+  "type": "module"
+}
